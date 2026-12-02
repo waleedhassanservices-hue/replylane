@@ -21,3 +21,4 @@
 - 2026-11-30 10:07 — Align card padding
 - 2026-11-30 16:26 — Review the latest screen changes
 - 2026-12-01 14:16 — Tidy list empty states
+- 2026-12-02 10:43 — Clarify form helper text
