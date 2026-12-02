@@ -22,3 +22,4 @@
 - 2026-11-30 16:26 — Review the latest screen changes
 - 2026-12-01 14:16 — Tidy list empty states
 - 2026-12-02 10:43 — Clarify form helper text
+- 2026-12-02 13:33 — Simplify the header wording
