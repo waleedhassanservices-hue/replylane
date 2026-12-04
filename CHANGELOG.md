@@ -24,3 +24,4 @@
 - 2026-12-02 10:43 — Clarify form helper text
 - 2026-12-02 13:33 — Simplify the header wording
 - 2026-12-02 15:31 — Refine the main screen copy
+- 2026-12-04 10:15 — Record a follow-up in the notes
