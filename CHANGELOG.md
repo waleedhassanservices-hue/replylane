@@ -27,3 +27,4 @@
 - 2026-12-04 10:15 — Record a follow-up in the notes
 - 2026-12-04 15:05 — Polish button labels
 - 2026-12-08 10:46 — Adjust spacing in the layout
+- 2026-12-08 15:33 — Tidy list empty states
