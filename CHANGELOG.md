@@ -29,3 +29,4 @@
 - 2026-12-08 10:46 — Adjust spacing in the layout
 - 2026-12-08 15:33 — Tidy list empty states
 - 2026-12-17 13:52 — Adjust the mobile spacing
+- 2026-12-17 17:26 — Refine the main screen copy
