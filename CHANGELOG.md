@@ -28,3 +28,4 @@
 - 2026-12-04 15:05 — Polish button labels
 - 2026-12-08 10:46 — Adjust spacing in the layout
 - 2026-12-08 15:33 — Tidy list empty states
+- 2026-12-17 13:52 — Adjust the mobile spacing
